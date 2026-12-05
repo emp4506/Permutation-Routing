@@ -8,6 +8,10 @@ In this project we compare how the naive bit-fixing, two-stage and hybrid algori
 
 `naive_bit_fixing.ipynb` routes each packet by fixing the leftmost bit where its current node and destination differ
 
+### Two Stage
+
+`two_stage_bit_fixing.ipynb` routes each packet to a random node and then that random node to the final destination.
+
 ### Hybrid
 `adaptive_bit_fixing.ipynb` routes each packet by fixing the leftmost bit unless congestion favors an alternative bit selected from up to two randomly sampled options.
 
