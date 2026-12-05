@@ -8,7 +8,10 @@ In this project we compare how the naive bit-fixing, two-stage and hybrid algori
 
 `naive_bit_fixing.ipynb` routes each packet by fixing the leftmost bit where its current node and destination differ
 
-Plots:
+### Hybrid
+`adaptive_bit_fixing.ipynb` routes each packet by fixing the leftmost bit unless congestion favors an alternative bit selected from up to two randomly sampled options.
+
+### All algorithms plot the following metrics:
 
 - Makespan vs n
 - Average delivery time per packet vs n
